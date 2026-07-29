@@ -1,0 +1,17 @@
+﻿[
+  {
+    "Name": "Eraclea",
+    "WindowPart": "Eraclea",
+    "ConditionTitlePart": "400"
+  },
+  {
+    "Name": "LordDono",
+    "WindowPart": "LordDono",
+    "ConditionTitlePart": "400"
+  },
+  {
+    "Name": "MGDono",
+    "WindowPart": "MGDono",
+    "ConditionTitlePart": "400"
+  }
+]
